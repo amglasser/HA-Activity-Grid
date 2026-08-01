@@ -194,7 +194,7 @@ class ActivityGridCoordinator(DataUpdateCoordinator):
                     "date": date_str,
                     "dayOfWeek": day_of_week,
                     "daysFromToday": i,
-                    "icon": icon,
+                    "conditionIcon": icon,
                     "weather": icon,
                     "mdi": condition["mdi"],
                     "temperatureHigh": temp_high,

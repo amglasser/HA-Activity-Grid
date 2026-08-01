@@ -17,10 +17,17 @@ One sensor per forecast day (default 8 days, configurable 1-16):
 Each sensor's **state** is that day's bike score (0-100+). Every other
 computed value lives in **attributes**:
 
-`dayOfWeek, date, icon, mdi, temperatureHigh, temperatureLow, tempMean,
-tempFeel, tempColor, tempScore, windSpeed, windScore, windColor,
-uvIndex, precipType, precipProbability, precipAccumulation, rainScore,
-bikeScore, grillScore, terraceScore, bike, grill, terrace`
+`dayOfWeek, date, conditionIcon, weather, mdi, temperatureHigh,
+temperatureLow, tempMean, tempFeel, tempColor, tempScore, windSpeed,
+windScore, windColor, uvIndex, precipType, precipProbability,
+precipAccumulation, rainScore, bikeScore, grillScore, terraceScore,
+bike, grill, terrace`
+
+Note: the condition slug (e.g. `cloudy`, `rain`, `clear-day`) is under
+`conditionIcon` / `weather`, not `icon` — `icon` is a reserved Home
+Assistant attribute name (it overrides the entity's frontend icon), so
+using it as a data field silently collides with the entity's own
+`mdi:bike` icon.
 
 `bike` / `grill` / `terrace` are the bucketed `RED` / `ORANGE` / `GREEN`
 strings the existing dashboard card logic expects.

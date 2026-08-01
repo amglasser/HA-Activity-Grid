@@ -71,7 +71,10 @@ class ActivityGridDaySensor(CoordinatorEntity, SensorEntity):
             return {}
         # Everything except bikeScore itself (already the state) stays
         # available as an attribute for dashboard cards to consume.
-        return {k: v for k, v in day.items()}
+        # Defensively drop 'icon' even if it ever reappears upstream -
+        # it's a reserved HA attribute name (frontend icon override) and
+        # will silently clobber/be clobbered rather than erroring.
+        return {k: v for k, v in day.items() if k != "icon"}
 
     @property
     def available(self) -> bool:
