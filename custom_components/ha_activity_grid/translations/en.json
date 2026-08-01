@@ -34,6 +34,11 @@
       "activity_grid_day": {
         "name": "Day {day}"
       }
+    },
+    "button": {
+      "generate_yaml": {
+        "name": "Generate dashboard YAML"
+      }
     }
   }
 }

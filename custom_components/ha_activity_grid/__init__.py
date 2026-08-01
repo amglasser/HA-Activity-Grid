@@ -20,7 +20,7 @@ from .const import (
 )
 from .coordinator import ActivityGridCoordinator
 
-PLATFORMS = ["sensor"]
+PLATFORMS = ["sensor", "button"]
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:

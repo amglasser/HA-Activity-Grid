@@ -32,6 +32,25 @@ using it as a data field silently collides with the entity's own
 `bike` / `grill` / `terrace` are the bucketed `RED` / `ORANGE` / `GREEN`
 strings the existing dashboard card logic expects.
 
+## Generating dashboard YAML
+
+Alongside the day sensors, this integration creates one button entity:
+`button.ha_activity_grid_generate_dashboard_yaml`.
+
+Press it (from its entity page, or add it to a dashboard as a button
+card) and it posts a persistent notification containing:
+
+1. A full **grid card** (`custom:button-card`), sized to the first 6
+   day sensors it finds for this instance.
+2. A **badge separator styles** snippet - the `styles:` field to paste
+   into an existing bubble-card separator to color its sub-buttons by
+   today's bike/grill/terrace condition.
+
+Both are generated from this instance's *actual* entity IDs (read from
+the entity registry, not guessed from a naming convention), so the
+output stays correct even after a rename or a `forecast_days` change.
+Copy either block straight into a dashboard's YAML editor.
+
 ## Installing
 
 ### Option A — HACS custom repository (recommended, matches HA-Mini-Weather)
