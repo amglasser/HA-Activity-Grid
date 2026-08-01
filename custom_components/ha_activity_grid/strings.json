@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HA Activity Grid",
+        "description": "Set up Open-Meteo based bike/grill/terrace activity scoring. Latitude/longitude default to this Home Assistant instance's home location.",
+        "data": {
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "forecast_days": "Forecast days",
+          "update_interval_minutes": "Update interval (minutes)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This location is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "HA Activity Grid options",
+        "data": {
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "forecast_days": "Forecast days",
+          "update_interval_minutes": "Update interval (minutes)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "activity_grid_day": {
+        "name": "Day {day}"
+      }
+    }
+  }
+}

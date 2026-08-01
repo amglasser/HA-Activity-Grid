@@ -1,0 +1,12 @@
+{
+  "domain": "ha_activity_grid",
+  "name": "HA Activity Grid",
+  "codeowners": ["@avery"],
+  "config_flow": true,
+  "documentation": "https://github.com/avery/HA-Activity-Grid",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/avery/HA-Activity-Grid/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

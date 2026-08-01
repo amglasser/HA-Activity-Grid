@@ -1,0 +1,6 @@
+{
+  "name": "HA Activity Grid",
+  "render_readme": true,
+  "homeassistant": "2024.6.0",
+  "iot_class": "cloud_polling"
+}
